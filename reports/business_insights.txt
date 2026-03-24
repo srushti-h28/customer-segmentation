@@ -1,0 +1,36 @@
+================================================================================
+CUSTOMER SEGMENTATION - BUSINESS INSIGHTS REPORT
+================================================================================
+
+### EXECUTIVE SUMMARY ###
+Total Customers: 10,000
+Total Revenue: $-0.00
+Segments Identified: 2
+
+### KEY FINDINGS ###
+• Highest Value Segment: Cluster 0 (Budget Conscious Shoppers) with avg spending $0.00
+• Most Frequent Buyers: Cluster 0 (Budget Conscious Shoppers) with 0.0 avg purchases
+• At-Risk Segments: Clusters [np.int32(1)] require immediate attention
+
+### PRIORITY ACTION ITEMS ###
+1. Implement personalized marketing campaigns for each segment
+2. Develop retention programs for high-risk customers
+3. Create VIP programs for premium customer segments
+4. Optimize budget allocation based on segment value
+5. Monitor key metrics per segment weekly
+
+### SEGMENT DETAILS ###
+
+--- Cluster 0 ---
+Customer Type: Budget Conscious Shoppers
+Size: 9999 customers (100.0%)
+Average Spending: $0.00
+Average Purchases: 0.0
+Average Income: $-0.00
+
+--- Cluster 1 ---
+Customer Type: Premium Loyal Customers
+Size: 1 customers (0.0%)
+Average Spending: $-0.19
+Average Purchases: -0.8
+Average Income: $2.44
